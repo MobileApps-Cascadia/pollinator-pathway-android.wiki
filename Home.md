@@ -1,3 +1,1 @@
 Welcome to the Sammamish Valley Pollinator Pathway Wiki!
-
-The purpose of the pollinator pathway app is twofold.  One is to educate the Sammamish Valley population about the essential role of pollinators, how diverse they are, and how we can support them in a time of climate change.  The second is to encourage farmers, businesses, schools, individuals and families to join in the work of providing diverse and connected habitats for the pollinators that we depend on.
