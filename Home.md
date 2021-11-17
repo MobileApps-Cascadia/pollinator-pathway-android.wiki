@@ -1,1 +1,1 @@
-Welcome to the Sammamish Valley Pollinator Pathway Wiki!
+Welcome to the Sammamish Valley Pollinator Pathway Wiki! We are a dedicated group of students working to design and build out an android app with a rich feature set designed for interested community members in the Sammamish Valley who want to join the local pathway and existing volunteers and pathway members.  
