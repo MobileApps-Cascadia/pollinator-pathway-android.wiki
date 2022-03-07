@@ -11,3 +11,7 @@ We create an application to help Pollinator members to have an account where the
 ## Focus
 
 We aim to connect all members in one platform to help educate and share each other's journey about pollination.
+
+## Users
+
+The PNWPP app is now targeting existing different members of the Sammamish Pollinator Pathway. Later on, it can be accessible to any new members to create an account and document their pollination journey.
