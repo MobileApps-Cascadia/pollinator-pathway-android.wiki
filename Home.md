@@ -2,6 +2,13 @@
 
 Welcome to the Sammamish Valley Pollinator Pathway! We are a dedicated group of students working on designing and building out an android app with a rich feature set designed for interested community members in the Sammamish Valley. They want to join the local pathway and existing volunteers and pathway members. 
 
+## What is Pollinator?
+
+Pollination is transferring pollen from the male anthers to the female stigma of a flower. Pollen is produced in plants, with both male and female gametophytes present.
+Pollination is often done by insects such as bees but can also be done by wind or other animals. In addition, some plants are self-pollinating, meaning they can transfer pollen to themselves and produce fruit without interaction with other plants.<br>
+[**Learn More**](https://beevesting.org/)
+
+
 ## Purpose
 
 The android application helps new members and existing members register and log in to their accounts to see and change their profile page.<br/>
