@@ -1,7 +1,7 @@
 ## Conceptual and Physical Model
 Have a look on how we built the database represent, so we can store and access information efficiently in the app based on user's requests.
 <br><br><br>
-![dataModel3](https://user-images.githubusercontent.com/67396845/157354486-49b24fd2-6510-49dd-a241-1ef901be7dc9.png)
+![Pollinators Data Model](https://user-images.githubusercontent.com/67396845/158686710-ba4ddd80-560e-4879-914a-5092dbeb90df.png)
 <br><br><br>
 
 ## Characteristics
