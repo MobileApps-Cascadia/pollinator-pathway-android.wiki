@@ -16,6 +16,9 @@ The user sees this when clicking on the "Account" button on the bottom navigatio
 After successfully logging in to the existing account, this is what the user gets to see personal information and all the associated paintings. Also, this is where the user can make all the changes to their data and each planting.
 <br><br><br>
 ![pnwpp_screen2](https://user-images.githubusercontent.com/67396845/157354706-dff223f2-e9f7-4194-ba0b-4b0cef0fa2fa.png)
+<br><br>
+![pnwpp_screen5](https://user-images.githubusercontent.com/67396845/158690987-17c045f2-4122-46a8-bc23-728273ddb02a.png)
+
 
 
 <br><br><br>
